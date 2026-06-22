@@ -2,6 +2,11 @@
 
 Health Companion is a browser-based mood journal application that helps users reflect on their daily emotions through simple sentiment analysis techniques. Users can write journal entries, receive mood insights, view wellness recommendations, and track emotional trends over time.
 
+## Live Demo
+``` bash
+https://vardhanbachu.github.io/Health-Companion/
+ ```
+
 ## Features
 
 * Daily mood journaling
